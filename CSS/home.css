@@ -1,0 +1,9 @@
+footer {
+  width: 100%;
+  padding: 10% 0%;
+  background-image: url(/images/f8.jpg);
+  background-position-y: -100px;
+  background-size: cover;
+  /* color: aliceblue; */
+  object-fit: cover;
+}
